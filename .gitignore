@@ -1,0 +1,13 @@
+target/
+.idea/
+.gradle/
+springboot-baseline/
+apache-maven-3.9.6/
+*.log
+*.ipr
+*.iws
+*.iml
+.settings/
+.classpath
+.project
+bin/
